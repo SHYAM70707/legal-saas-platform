@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="admin-header">
+  <img src="{{ url_for('static', filename='images/logo.png') }}" width="120">
+  <h2>Company Dashboard</h2>
+</div>
+
+<div class="cards">
+  <div class="card">
+    <h3>Total Users</h3>
+    <p>{{ total_users }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Active Compliances</h3>
+    <p>{{ active_compliances }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Pending Tasks</h3>
+    <p>{{ pending_tasks }}</p>
+  </div>
+</div>
+
+<nav class="admin-nav">
+  <a href="/admin/users">Users</a>
+  <a href="/admin/reports">Reports</a>
+  <a href="/admin/settings">Settings</a>
+</nav>
+
+{% endblock %}

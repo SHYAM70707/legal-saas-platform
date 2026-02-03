@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Company Settings</h2>
+
+<form method="POST">
+  <label>Company Name</label>
+  <input type="text" name="company_name" value="{{ company.name }}">
+
+  <label>Email</label>
+  <input type="email" name="email" value="{{ company.email }}">
+
+  <button type="submit">Update Settings</button>
+</form>
+
+<hr>
+
+<h3>Subscription Plan</h3>
+<p>Current Plan: <b>{{ company.plan }}</b></p>
+
+<a href="/payment/upgrade">Upgrade Plan</a>
+
+{% endblock %}

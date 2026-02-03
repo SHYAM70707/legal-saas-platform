@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Compliance Reports</h2>
+
+<table>
+  <tr>
+    <th>Law Name</th>
+    <th>Status</th>
+    <th>Due Date</th>
+  </tr>
+
+  {% for report in reports %}
+  <tr>
+    <td>{{ report.name }}</td>
+    <td>{{ report.status }}</td>
+    <td>{{ report.due_date }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+<a href="/admin/dashboard">⬅ Back to Dashboard</a>
+
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Compliance Status</h2>
+
+<table>
+  <tr>
+    <th>Law</th>
+    <th>Status</th>
+    <th>Due Date</th>
+  </tr>
+
+  {% for item in compliances %}
+  <tr>
+    <td>{{ item.name }}</td>
+    <td>{{ item.status }}</td>
+    <td>{{ item.due_date }}</td>
+  </tr>
+  {% endfor %}
+</table>
+
+{% endblock %}
